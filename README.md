@@ -45,7 +45,7 @@ Se evalúa cómo se relacionan el ranking, el torneo, la superficie y el periodo
 
 ## Previsualización
 
-![Vista previa del dashboard ATP Tenis](imagen_2026-12-22_203604121.png)!
+![Vista previa del dashboard ATP Tenis](imagen_2026-12-22_203604121.png)
 
 
 
