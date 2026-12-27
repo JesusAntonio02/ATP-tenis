@@ -54,6 +54,13 @@ Se evalúa cómo se relacionan el ranking, el torneo, la superficie y el periodo
 - A nivel global del conjunto analizado, el ranking por sí solo no garantiza una ventaja aplastante: la distribución observada se acerca a **53 %** para el jugador mejor rankeado frente a **47 %** para el de peor ranking (revisa la etiqueta si en tu borrador invertiste los términos).
 - Esta brecha depende fuertemente de la diferencia de puestos entre rivales y del contexto del partido.
 
+
+## Estructura del proyecto
+
+## Como explorar el proyecto
+
+
+
 ## Limitaciones y próximos pasos
 
 - Documentar el filtro exacto de años y el tratamiento de retiros/W.O. en las medidas DAX.
