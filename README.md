@@ -43,5 +43,3 @@ Preguntas clave
 ## Resultados Clave
 
 Bueno hay diversos resultados interesantes de los cuales podriamos sacar hipotesis y conclusiones del deporte del tenis pero algunos de los resultados principales fue que el puesto en el ranking entre los dos jugadores a enfrentarse no indica que la probabilidad de victoaria al jugador con mejor puesto en el ranking se incline de manera abrupta hacia el. si no que tienen casi la misma probailidad con 47% al de pusto mas bajo contra 53% al de puesto mas alto, esta probabilida obviamente es dependiente de la diferencia en peustos de ranking pero tomando en cuenta todos los partidos analisados en este reporte, esos son los numero obtenidos.
-
-
